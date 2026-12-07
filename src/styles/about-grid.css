@@ -199,7 +199,7 @@
 }
 
 .agrid__cell-mark--pin {
-  color: var(--accent2);
+  color: var(--accent2-ink);
   background: rgba(15, 182, 214, 0.12);
   box-shadow: inset 0 0 0 1px rgba(15, 182, 214, 0.28);
 }

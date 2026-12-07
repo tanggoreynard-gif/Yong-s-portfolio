@@ -329,7 +329,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent2, #38bdf8);
+  color: var(--accent2-ink);
 }
 
 .flagship__spec-title {

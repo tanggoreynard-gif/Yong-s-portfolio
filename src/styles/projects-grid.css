@@ -345,7 +345,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--accent2, var(--orange-ink));
+  color: var(--accent2-ink);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -368,7 +368,7 @@
 }
 .bento__card--build:hover .bento__build-title,
 .bento__build:hover .bento__build-title {
-  color: var(--accent2, #38bdf8);
+  color: var(--accent2-ink);
 }
 .bento__build-desc {
   font-size: clamp(9px, 0.58vw, 10.5px);

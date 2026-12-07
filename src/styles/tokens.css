@@ -9,7 +9,10 @@
   --ink-soft:     #3F4451;                                  /* Secondary headings/text */
   --muted:        #666B78;                                  /* Muted/caption text */
   --accent:       #5B4FE0;                                  /* Primary accent (indigo/violet) */
-  --accent2:      #0FB6D6;                                  /* Secondary accent (cyan) */
+  --accent2:      #0FB6D6;                                  /* Secondary accent (cyan) - decoration only, 2.4:1 on white */
+  --accent2-ink:  #0E7490;                                  /* Cyan for TEXT/ICONS on light surfaces (4.8:1+ on bg, card, cyan tint) */
+  --accent-fill:  #5B4FE0;                                  /* Background behind white text (5.8:1) */
+  --accent-fill-active: #4A3ED1;                            /* Pressed/current state of --accent-fill (7.2:1) */
   --accent-soft:  #EEECFF;                                  /* Light accent tint (selection, hover fills) */
   --grad:         linear-gradient(90deg, #5B4FE0, #0FB6D6); /* Indigo->cyan gradient used on accents/badges */
 
@@ -31,7 +34,7 @@
   --plate:        var(--bg);           /* #F2F3F7 */
   --plate-ink:    var(--ink);          /* #12141C */
   --panel-dark:   #0E1017;
-  --verified:     var(--accent2);      /* #0FB6D6 */
+  --verified:     var(--accent2-ink);
 
   --success:      #2E9E6B;             /* form status ok */
   --error:        #D9544F;             /* form status error */
@@ -104,6 +107,9 @@
   --muted:        #8E94A5;
   --accent:       #7469F5;
   --accent2:      #22D3EE;
+  --accent2-ink:  #22D3EE;             /* bright cyan passes on dark (10.5:1) */
+  --accent-fill:  #5B4FE0;             /* keep the deeper indigo under white text: #7469F5 is only 4.1:1 */
+  --accent-fill-active: #4A3ED1;
   --accent-soft:  rgba(91, 79, 224, 0.20);
   --grad:         linear-gradient(90deg, #7469F5, #22D3EE);
 
@@ -122,7 +128,7 @@
   --orange-hover: #8C83FA;
   --orange-ink:   var(--accent);
   --panel-dark:   #090B10;
-  --verified:     var(--accent2);
+  --verified:     var(--accent2-ink);
   --brands-chip-bg: var(--card);
   --brands-chip-border: var(--border);
 

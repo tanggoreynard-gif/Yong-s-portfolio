@@ -656,7 +656,7 @@
   flex: 1 1 auto;
 }
 .home__site-btn--live:hover {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #ffffff !important;
 }
 .home__site-btn--inspect {

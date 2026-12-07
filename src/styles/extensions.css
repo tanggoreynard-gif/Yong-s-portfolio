@@ -5912,7 +5912,7 @@ img.about__stat-badge {
   gap: 6px;
   padding: 8px 14px;
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #FFFFFF;
   font-size: 12px;
   font-weight: 600;
@@ -6149,7 +6149,7 @@ img.about__stat-badge {
   gap: 5px;
   font-size: 11px;
   font-weight: 600;
-  color: var(--accent2);
+  color: var(--accent2-ink);
   white-space: nowrap;
 }
 .wfs__footer-text {

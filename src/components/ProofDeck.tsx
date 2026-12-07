@@ -233,7 +233,7 @@ export function ProofLightbox({
 
         <div className="proof-modal__footer">
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <CheckCircle size={15} weight="fill" color="#0FB6D6" />
+            <CheckCircle size={15} weight="fill" style={{ color: 'var(--accent2-ink)' }} />
             <span>Interactive Live Website Sandbox · Fully Navigable</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
