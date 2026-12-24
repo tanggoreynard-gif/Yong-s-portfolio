@@ -562,6 +562,7 @@ section.faq-section {
   font-size: 18px; color: var(--lime); transition: transform .25s ease;
   margin-left: 16px; flex-shrink: 0;
 }
+.faq-header { width: 100%; border: 0; background: none; color: inherit; font: inherit; text-align: left; }
 .faq-item.open .faq-toggle-icon { transform: rotate(45deg); }
 .faq-body {
   max-height: 0; overflow: hidden;
@@ -1061,7 +1062,7 @@ footer.site-footer {
           </div>
           <div class="form-group">
             <label for="form-phone">Phone Number</label>
-            <input type="tel" id="form-phone" class="form-control" placeholder="(512) 234-5678" required>
+            <input type="tel" id="form-phone" class="form-control" placeholder="(512) 234-5678" required pattern="[\s\+\(\)\.\-]*(?:\d[\s\+\(\)\.\-]*){7,15}" title="Enter a phone number with at least 7 digits">
           </div>
           <div class="form-group">
             <label for="form-goal">What's your primary goal?</label>
@@ -1076,7 +1077,7 @@ footer.site-footer {
         </form>
         <div class="form-toast" id="form-toast">
           <span><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
-          <span><strong>Session Reserved!</strong> Coach Alex Carter will reach out within 24 hours to schedule your consultation.</span>
+          <span><strong>This is a demo, so nothing was sent.</strong> On a live site, a coach would reach out to schedule your session.</span>
         </div>
       </div>
     </div>
@@ -1094,10 +1095,10 @@ footer.site-footer {
 
     <div class="faq-accordion-wrap">
       <div class="faq-item open">
-        <div class="faq-header" onclick="toggleFaq(this)">
+        <button type="button" class="faq-header" aria-expanded="true" onclick="toggleFaq(this)">
           <span class="faq-q-text">What if I am completely out of shape or brand new to strength training?</span>
           <span class="faq-toggle-icon">+</span>
-        </div>
+        </button>
         <div class="faq-body">
           <p class="faq-answer-p">
             Most of our clients come to us after years away from consistent exercise. We begin with a comprehensive joint mobility and movement baseline screen, calibrating weights and intensities strictly to your current ability so you progress safely without injury.
@@ -1106,10 +1107,10 @@ footer.site-footer {
       </div>
 
       <div class="faq-item">
-        <div class="faq-header" onclick="toggleFaq(this)">
+        <button type="button" class="faq-header" aria-expanded="false" onclick="toggleFaq(this)">
           <span class="faq-q-text">How many days per week do I realistically need to train for real results?</span>
           <span class="faq-toggle-icon">+</span>
-        </div>
+        </button>
         <div class="faq-body">
           <p class="faq-answer-p">
             For 90% of busy professionals, 3 high-intent, 50-minute strength sessions per week yield transformative strength gains and body composition changes when paired with our nutrition habits.
@@ -1118,10 +1119,10 @@ footer.site-footer {
       </div>
 
       <div class="faq-item">
-        <div class="faq-header" onclick="toggleFaq(this)">
+        <button type="button" class="faq-header" aria-expanded="false" onclick="toggleFaq(this)">
           <span class="faq-q-text">Do you provide rigid meal plans or realistic nutritional coaching?</span>
           <span class="faq-toggle-icon">+</span>
-        </div>
+        </button>
         <div class="faq-body">
           <p class="faq-answer-p">
             We reject miserable crash diets. We engineer flexible macronutrient targets and behavioral habit systems that allow you to travel, attend business dinners, and enjoy social life while sustaining leanness.
@@ -1130,10 +1131,10 @@ footer.site-footer {
       </div>
 
       <div class="faq-item">
-        <div class="faq-header" onclick="toggleFaq(this)">
+        <button type="button" class="faq-header" aria-expanded="false" onclick="toggleFaq(this)">
           <span class="faq-q-text">Can I train hybrid or online if my travel schedule is erratic?</span>
           <span class="faq-toggle-icon">+</span>
-        </div>
+        </button>
         <div class="faq-body">
           <p class="faq-answer-p">
             Yes. We offer fully integrated hybrid setups where your in-studio sessions sync seamlessly with customized hotel gym programming via our coaching portal when traveling.
@@ -1142,10 +1143,10 @@ footer.site-footer {
       </div>
 
       <div class="faq-item">
-        <div class="faq-header" onclick="toggleFaq(this)">
+        <button type="button" class="faq-header" aria-expanded="false" onclick="toggleFaq(this)">
           <span class="faq-q-text">What actually happens during the 1-on-1 strategy consultation?</span>
           <span class="faq-toggle-icon">+</span>
-        </div>
+        </button>
         <div class="faq-body">
           <p class="faq-answer-p">
             A 30-minute private deep dive: we analyze your current training roadblocks, perform a non-invasive movement assessment, and hand you a personalized physical roadmap whether you join Forge or not. Zero sales pressure.
@@ -1154,10 +1155,10 @@ footer.site-footer {
       </div>
 
       <div class="faq-item">
-        <div class="faq-header" onclick="toggleFaq(this)">
+        <button type="button" class="faq-header" aria-expanded="false" onclick="toggleFaq(this)">
           <span class="faq-q-text">Where is the private studio located and what parking is available?</span>
           <span class="faq-toggle-icon">+</span>
-        </div>
+        </button>
         <div class="faq-body">
           <p class="faq-answer-p">
             We are located at 2417 Westlake Drive in Austin, TX. Our private facility offers reserved gated parking and complimentary valet so arriving for early morning or evening sessions is completely friction-free.
@@ -1200,7 +1201,7 @@ footer.site-footer {
         <div class="loc-block" style="margin-bottom: 0;">
           <div class="loc-lbl">DIRECT CONTACT</div>
           <div class="loc-val">
-            Phone: <a href="tel:5128942210" style="color: var(--lime); font-weight: 700;">(512) 894-2210</a><br>
+            Phone: <a href="tel:5125550167" style="color: var(--lime); font-weight: 700;">(512) 555-0167</a><br>
             Email: <a href="mailto:austin@forgefitness.co" style="color: #cbd5e1;">austin@forgefitness.co</a>
           </div>
         </div>
@@ -1267,7 +1268,7 @@ footer.site-footer {
 <script>
 function toggleFaq(headerEl) {
   const item = headerEl.parentElement;
-  item.classList.toggle('open');
+  headerEl.setAttribute('aria-expanded', item.classList.toggle('open'));
 }
 
 function openModal() {

@@ -782,7 +782,7 @@ footer{
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </button>
         <button class="btn-secondary" onclick="openTalentModal('employer')">
-          Download Executive Salary Index
+          Request a Consultation
         </button>
       </div>
       <div class="hero-trust">
@@ -1300,7 +1300,7 @@ footer{
         <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:20px">
           <input type="text" class="form-control" placeholder="Full Name" required id="mName">
           <input type="email" class="form-control" placeholder="Direct Email" required id="mEmail">
-          <input type="tel" class="form-control" placeholder="Direct Phone / WhatsApp" required id="mPhone">
+          <input type="tel" class="form-control" placeholder="Direct Phone / WhatsApp" required pattern="[\s\+\(\)\.\-]*(?:\d[\s\+\(\)\.\-]*){7,15}" title="Enter a phone number with at least 7 digits" id="mPhone">
           <select class="form-control" id="mRoleType">
             <option value="employer">I represent an Employer / Board</option>
             <option value="candidate">I am an Executive exploring opportunities</option>
@@ -1312,9 +1312,9 @@ footer{
 
     <div class="modal-feedback" id="modalSuccessContent">
       <div class="feedback-icon">✓</div>
-      <h3 class="modal-title" style="margin-bottom:8px">Confidential Request Received</h3>
+      <h3 class="modal-title" style="margin-bottom:8px">Demo Complete</h3>
       <p class="modal-desc" style="margin-bottom:20px">
-        Your information has been logged into our secure pipeline. A Managing Director will reach out to you within 2 business hours.
+        This is a demo, so nothing was sent. On a live site, a practice partner would contact you.
       </p>
       <button class="btn-primary" style="width:100%;justify-content:center" onclick="closeTalentModal()">Close Window</button>
     </div>
@@ -1389,7 +1389,7 @@ function handleTalentSubmit(e){
   e.preventDefault();
   const btn = document.getElementById('btnSubmit');
   const orig = btn.innerText;
-  btn.innerText = 'Routing to Executive CRM...';
+  btn.innerText = 'Sending...';
   btn.disabled = true;
 
   setTimeout(() => {
@@ -1406,7 +1406,7 @@ function handleModalSubmit(e){
   e.preventDefault();
   const btn = document.getElementById('modalSubmitBtn');
   const orig = btn.innerText;
-  btn.innerText = 'Encrypting & Routing...';
+  btn.innerText = 'Sending...';
   btn.disabled = true;
 
   setTimeout(() => {
@@ -1414,6 +1414,7 @@ function handleModalSubmit(e){
     btn.disabled = false;
     document.getElementById('modalFormContent').style.display = 'none';
     document.getElementById('modalSuccessContent').classList.add('is-shown');
+    e.target.reset();
   }, 700);
 }
 

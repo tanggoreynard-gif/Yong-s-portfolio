@@ -139,11 +139,11 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
   <fieldset id="s2" hidden><legend>Pick a day and time</legend><div class="opts days" id="days"></div><div class="opts times" id="times"></div><button type="button" class="back" data-go="1">&larr; Back</button></fieldset>
   <form id="s3" hidden><p class="rating" id="summary" style="margin-bottom:12px"></p>
    <label>First name<input name="name" autocomplete="given-name" required></label>
-   <label>Mobile number<input name="phone" type="tel" autocomplete="tel" required></label>
+   <label>Mobile number<input name="phone" type="tel" autocomplete="tel" required pattern="[\s\+\(\)\.\-]*(?:\d[\s\+\(\)\.\-]*){7,15}" title="Enter a phone number with at least 7 digits"></label>
    <label>Email<input name="email" type="email" autocomplete="email" required></label>
    <button class="btn" type="submit">Book my visit</button><button type="button" class="back" data-go="2">&larr; Back</button></form>
   <div id="done" hidden role="status"><h3 id="thanks"></h3><p class="lead" style="margin-top:8px">This is a demo, so no appointment was booked. On a live site, a confirmation text goes out now and reminders follow before the visit.</p></div>
-  <p class="fine">No payment needed to book. Prefer to talk? <a href="tel:+15128903400">(512) 890-3400</a></p>
+  <p class="fine">No payment needed to book. Prefer to talk? <a href="tel:+15125550142">(512) 555-0142</a></p>
  </div>
  <img class="hero-img" src="/samples/lumina/hero-dentist-patient.webp" alt="Dr. Bennett reviewing a scan with a smiling patient" width="1376" height="768">
 </div></div>
@@ -174,8 +174,8 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
  <img loading="lazy" src="/samples/lumina/lounge.webp" alt="Patient lounge at Lumina Dental Studio" width="1200" height="896">
 </div></section>
 </main>
-<footer><div class="wrap"><p>&copy; 2026 Lumina Dental Studio. Information here does not replace a clinical diagnosis.</p><p>Website demo for a fictional business. Prices, ratings, reviews and bookings are samples.</p><a href="tel:+15128903400">(512) 890-3400</a></div></footer>
-<div class="dock"><a class="call" href="tel:+15128903400">Call</a><a class="btn" href="#book">Book my visit</a></div>
+<footer><div class="wrap"><p>&copy; 2026 Lumina Dental Studio. Information here does not replace a clinical diagnosis.</p><p>Website demo for a fictional business. Prices, ratings, reviews and bookings are samples.</p><a href="tel:+15125550142">(512) 555-0142</a></div></footer>
+<div class="dock"><a class="call" href="tel:+15125550142">Call</a><a class="btn" href="#book">Book my visit</a></div>
 <script>
 const $=id=>document.getElementById(id), pick={}
 function go(n){

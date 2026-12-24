@@ -373,9 +373,6 @@ nav{
 .testi-quote{
   font-size:14.5px;color:var(--text-main);line-height:1.7;font-style:italic;flex:1;
 }
-.testi-readmore{
-  font-size:12.5px;font-weight:700;color:var(--forest);text-decoration:underline;cursor:pointer;
-}
 .testi-author-row{
   display:flex;align-items:center;gap:14px;border-top:1px solid var(--border-light);padding-top:16px;
 }
@@ -1136,9 +1133,8 @@ footer{
     <div class="testi-card">
       <div class="testi-stars">★★★★★</div>
       <p class="testi-quote">
-        "The level of empathy and genuine attention our mother receives is extraordinary. Serene Haven turned what felt like an overwhelming transition into absolute peace..."
+        "The level of empathy and genuine attention our mother receives is extraordinary. Serene Haven turned what felt like an overwhelming transition into absolute peace."
       </p>
-      <div class="testi-readmore">Read more</div>
       <div class="testi-author-row">
         <div class="testi-avatar">
           <span aria-hidden="true">L</span>
@@ -1156,7 +1152,6 @@ footer{
       <p class="testi-quote">
         "From day one, the consistency and warmth of the care team gave us our family dynamic back. We are no longer stressed caregivers: we get to simply be his loving children again."
       </p>
-      <div class="testi-readmore">Read more</div>
       <div class="testi-author-row">
         <div class="testi-avatar">
           <span aria-hidden="true">D</span>
@@ -1174,7 +1169,6 @@ footer{
       <p class="testi-quote">
         "Finding dependable, compassionate support in Scottsdale was our top priority. Serene Haven felt like a natural extension of our own home from the very first consultation."
       </p>
-      <div class="testi-readmore">Read more</div>
       <div class="testi-author-row">
         <div class="testi-avatar">
           <span aria-hidden="true">E</span>
@@ -1404,7 +1398,7 @@ footer{
             </div>
             <div class="form-group">
               <label class="form-label" for="phone">Phone Number *</label>
-              <input class="form-input" type="tel" id="phone" required placeholder="(480) 555-0148">
+              <input class="form-input" type="tel" id="phone" required placeholder="(480) 555-0148" pattern="[\s\+\(\)\.\-]*(?:\d[\s\+\(\)\.\-]*){7,15}" title="Enter a phone number with at least 7 digits">
             </div>
             <div class="form-group full">
               <label class="form-label" for="email">Email Address *</label>
@@ -1510,9 +1504,9 @@ footer{
   <div class="modal-card">
     <button type="button" class="modal-close" onclick="closeModal()">✕</button>
     <div class="modal-icon">✓</div>
-    <h3 class="modal-h3">Consultation Requested</h3>
+    <h3 class="modal-h3">Demo Complete</h3>
     <p class="modal-p">
-      Thank you, <strong id="confContact">Family</strong>. A dedicated Serene Haven Care Coordinator has received your request and will call your phone shortly during your preferred time window to discuss your loved one's personalized care plan.
+      Thank you, <strong id="confContact">Family</strong>. This is a demo, so nothing was sent. On a live site, a care coordinator would call you during your preferred time.
     </p>
     <button type="button" class="btn-dark" onclick="closeModal()" style="width:100%;padding:14px">
       Return to Website
@@ -1531,11 +1525,14 @@ function handleBooking(e) {
   const contact = document.getElementById('contactName').value;
   document.getElementById('confContact').textContent = contact || 'Family';
   document.getElementById('confirmModal').classList.add('open');
+  e.target.reset();
 }
 
 function closeModal() {
   document.getElementById('confirmModal').classList.remove('open');
 }
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 </script>
 </body>
 </html>
