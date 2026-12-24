@@ -383,7 +383,7 @@ nav{
   width:46px;height:46px;border-radius:50%;overflow:hidden;background:#eee;flex-shrink:0;
   border:2px solid var(--cream-bg);
 }
-.testi-avatar img{width:100%;height:100%;object-fit:cover}
+.testi-avatar{display:flex;align-items:center;justify-content:center;background:var(--sage-light);color:var(--sage-dark);font-weight:700;font-size:18px}
 .testi-name{font-size:14px;font-weight:700;color:var(--forest)}
 .testi-loc{font-size:12px;color:#9b7a48}
 
@@ -600,7 +600,7 @@ footer{
 @media(max-width:680px){
   .services-grid, .testimonials-grid, .coverage-grid, .footer-wrap, .form-grid{grid-template-columns:1fr}
   .form-group.full, .form-submit{grid-column:span 1}
-  .trust-wrap{grid-template-columns:1fr 1fr;gap:16px}
+  .trust-wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .nav-links{display:none}
   .hotline-bar{display:none}
   .hero{padding:48px 18px 60px}
@@ -620,6 +620,7 @@ footer{
   .tag-pill,.tag-sage,.vetting-badge,.timeline-step-tag,.consult-tag,.consult-quote-author,.form-security{font-size:12px !important}
   .back-link,.care-card-link,.footer-links a,.footer-bottom a,.hotline-phone,.logo,.nav-links a,.btn-nav{display:inline-flex !important;align-items:center;justify-content:center;min-height:44px;min-width:44px}
   @media (max-width:480px){.logo{white-space:nowrap;font-size:18px !important}.btn-nav{white-space:nowrap;padding-left:14px !important;padding-right:14px !important}}
+  @media (max-width:374px){.trust-wrap{grid-template-columns:minmax(0,1fr)}.logo{font-size:16px !important;gap:8px}.logo>:first-child{flex-shrink:0}.btn-nav{padding-left:12px !important;padding-right:12px !important}}
   @media (max-width:700px){.portfolio-banner{padding:0 14px;font-size:12px}.back-long{display:none}.portfolio-banner p{text-align:right}}
 </style>
 </head>
@@ -1140,7 +1141,7 @@ footer{
       <div class="testi-readmore">Read more</div>
       <div class="testi-author-row">
         <div class="testi-avatar">
-          <img src="/samples/haven/avatar-laura.webp" alt="Laura M." loading="lazy">
+          <span aria-hidden="true">L</span>
         </div>
         <div>
           <div class="testi-name">Laura M.</div>
@@ -1158,7 +1159,7 @@ footer{
       <div class="testi-readmore">Read more</div>
       <div class="testi-author-row">
         <div class="testi-avatar">
-          <img src="/samples/haven/avatar-david.webp" alt="David R." loading="lazy">
+          <span aria-hidden="true">D</span>
         </div>
         <div>
           <div class="testi-name">David R.</div>
@@ -1176,7 +1177,7 @@ footer{
       <div class="testi-readmore">Read more</div>
       <div class="testi-author-row">
         <div class="testi-avatar">
-          <img src="/samples/haven/avatar-eleanor.webp" alt="Eleanor S." loading="lazy">
+          <span aria-hidden="true">E</span>
         </div>
         <div>
           <div class="testi-name">Eleanor S.</div>
