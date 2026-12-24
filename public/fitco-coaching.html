@@ -51,37 +51,16 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 img { display: block; max-width: 100%; height: auto; }
 
 /* ─── Top Portfolio Navigation Bar ─────────────────────────────────────────── */
-.portfolio-banner {
-  position: sticky; top: 0; z-index: 1000;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 10px 24px;
-  background: rgba(8, 10, 14, 0.96);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--border);
-  font-size: 12.5px;
+.portfolio-banner{
+  position:sticky;top:0;z-index:1000;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  height:44px;padding:0 24px;
+  background:#080a0e;color:#b6c0cf;
+  border-bottom:1px solid var(--border);
+  font-size:13px;line-height:1.3;
 }
-.portfolio-banner a.back-link {
-  display: inline-flex; align-items: center; gap: 7px;
-  color: var(--lime); font-weight: 700;
-  padding: 5px 14px; border-radius: var(--radius-pill);
-  background: var(--lime-dim);
-  border: 1px solid rgba(198, 255, 0, 0.32);
-  transition: all .2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.portfolio-banner a.back-link:hover {
-  background: var(--lime); color: #000;
-  box-shadow: 0 0 16px var(--lime-glow);
-  transform: translateY(-1px);
-}
-.portfolio-badge {
-  color: var(--text-muted); font-size: 12px;
-  display: flex; align-items: center; gap: 8px;
-}
-.portfolio-dot {
-  width: 7px; height: 7px; border-radius: 50%;
-  background: var(--lime); display: inline-block;
-  box-shadow: 0 0 8px var(--lime);
-}
+.portfolio-banner a.back-link{flex-shrink:0;color:var(--lime);font-weight:600;font-size:13px !important;white-space:nowrap;text-decoration:none}
+.portfolio-banner a.back-link:hover{text-decoration:underline}
 
 /* ─── Main Site Header (Slide 1 Navbar) ────────────────────────────────────── */
 header.site-nav {
@@ -157,7 +136,7 @@ header.site-nav {
 section.hero {
   position: relative;
   min-height: 640px;
-  background: #020404 url('/samples/fitco/hero-gym-full.jpg?v=2') right center / cover no-repeat;
+  background: #020404 url('/samples/fitco/hero-gym-full.webp?v=2') right center / cover no-repeat;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -285,7 +264,7 @@ section.workout-gap {
 .gap-cta-row { margin-top: 14px; }
 .gap-right-visual {
   position: relative;
-  background: #000 url('/samples/fitco/athlete-sitting.jpg?v=2') center center / cover no-repeat;
+  background: #000 url('/samples/fitco/athlete-sitting.webp?v=2') center center / cover no-repeat;
   min-height: 420px;
 }
 .gap-right-visual::before {
@@ -730,35 +709,36 @@ footer.site-footer {
   .nav-menu { display: none; }
   .disciplines-grid { grid-template-columns: 1fr; }
   .protocol-grid { grid-template-columns: 1fr; }
-  .portfolio-banner { font-size: 11px; padding: 8px 16px; }
 }
 @media (max-width: 640px) {
-  .portfolio-banner { justify-content: center; padding: 8px 14px; }
-  .portfolio-badge { display: none; }
-  .portfolio-banner a.back-link { font-size: 11.5px; padding: 4px 12px; white-space: nowrap; }
   .brand-logo { font-size: 16px; }
   .btn-nav-lime { font-size: 10.5px; padding: 8px 12px; letter-spacing: 0.04em; }
 }
+
+  /* a11y pass */
+  .footer-bottom span{color:#8391a7 !important}
+  input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px !important}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+  :root{--text-dim:#8391a7}
+  .back-link,.btn-nav-lime,.hero-badge-pill,.section-tag,.disc-link,.form-group label,.loc-lbl{font-size:12px !important}
+  .back-link,.btn-secondary-hero,.disc-link,.loc-val a,.footer-links a,.brand-logo,.nav-menu a,.btn-nav-lime{display:inline-flex !important;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  @media (max-width:480px){.brand-logo{white-space:nowrap;font-size:14px !important}.brand-icon{display:none}.btn-nav-lime{white-space:nowrap;padding-left:10px !important;padding-right:10px !important;letter-spacing:0 !important}}
+  @media (max-width:700px){.portfolio-banner{padding:0 14px;font-size:12px}.back-long{display:none}.portfolio-banner p{text-align:right}}
 </style>
 </head>
 <body>
 
 <!-- TOP STICKY PORTFOLIO BANNER -->
 <div class="portfolio-banner">
-  <a href="/" class="back-link">
-    ← Return to Reynard's Portfolio
-  </a>
-  <div class="portfolio-badge">
-    <span class="portfolio-dot"></span>
-    Live Website Demo • Forge Fitness Co.
-  </div>
+  <a href="/" class="back-link" aria-label="Return to Reynard's Portfolio">←&nbsp;<span class="back-long">Return to Reynard's&nbsp;</span>Portfolio</a>
+  <p>Sample site built by Reynard Tanggo. Reviews and numbers are examples.</p>
 </div>
 
 <!-- SITE NAVIGATION HEADER (Slide 1 Navbar) -->
 <header class="site-nav">
   <div class="nav-wrap">
     <a href="#hero" class="brand-logo">
-      <span class="brand-icon">🏋️</span>
+      <span class="brand-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span>
       Forge Fitness Co.
     </a>
     <nav class="nav-menu">
@@ -855,7 +835,7 @@ footer.site-footer {
           </p>
         </div>
         <div class="reviewer-row">
-          <img src="/samples/fitco/avatar-sarah.png" alt="Sarah M." class="reviewer-avatar">
+          <img loading="lazy" src="/samples/fitco/avatar-sarah.webp" alt="Sarah M." class="reviewer-avatar">
           <div>
             <div class="reviewer-name">Sarah M., Age 34</div>
             <div class="reviewer-title">Senior Product Director</div>
@@ -872,7 +852,7 @@ footer.site-footer {
           </p>
         </div>
         <div class="reviewer-row">
-          <img src="/samples/fitco/avatar-michael.png" alt="Michael R." class="reviewer-avatar">
+          <img loading="lazy" src="/samples/fitco/avatar-michael.webp" alt="Michael R." class="reviewer-avatar">
           <div>
             <div class="reviewer-name">Michael R., Age 41</div>
             <div class="reviewer-title">Tech Executive &amp; Father of Two</div>
@@ -889,7 +869,7 @@ footer.site-footer {
           </p>
         </div>
         <div class="reviewer-row">
-          <img src="/samples/fitco/avatar-jessica.png" alt="Jessica T." class="reviewer-avatar">
+          <img loading="lazy" src="/samples/fitco/avatar-jessica.webp" alt="Jessica T." class="reviewer-avatar">
           <div>
             <div class="reviewer-name">Jessica T., Age 29</div>
             <div class="reviewer-title">Creative Strategist</div>
@@ -1023,7 +1003,7 @@ footer.site-footer {
   <section class="coach-section" id="coach">
     <div class="coach-grid">
       <div class="coach-photo-wrap">
-        <img src="/samples/fitco/coach-alex-full.jpg" alt="Coach Alex Carter, Founder & Head of Human Performance">
+        <img loading="lazy" src="/samples/fitco/coach-alex-full.webp" alt="Coach Alex Carter, Founder & Head of Human Performance">
       </div>
       <div class="coach-details">
         <span class="section-tag">MEET YOUR COACH</span>
@@ -1095,7 +1075,7 @@ footer.site-footer {
           <button type="submit" class="form-submit-btn">CLAIM MY FREE SESSION →</button>
         </form>
         <div class="form-toast" id="form-toast">
-          <span>⚡</span>
+          <span><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
           <span><strong>Session Reserved!</strong> Coach Alex Carter will reach out within 24 hours to schedule your consultation.</span>
         </div>
       </div>
@@ -1247,7 +1227,7 @@ footer.site-footer {
   <div class="footer-wrap">
     <div class="footer-top">
       <div class="brand-logo">
-        <span class="brand-icon">🏋️</span>
+        <span class="brand-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span>
         Forge Fitness Co.
       </div>
       <nav class="footer-links">

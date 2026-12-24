@@ -54,32 +54,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 /* ─── Top Portfolio Banner ────────────────────────────────────────────────── */
 .portfolio-banner{
   position:sticky;top:0;z-index:1000;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:10px 24px;
-  background:#050811;color:#fff;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  height:44px;padding:0 24px;
+  background:#050811;color:#b6c2d6;
   border-bottom:1px solid rgba(255,255,255,0.08);
-  font-size:12px;
+  font-size:13px;line-height:1.3;
 }
-.portfolio-banner a.back-link{
-  display:inline-flex;align-items:center;gap:6px;
-  color:#fff;font-weight:700;
-  padding:4px 12px;border-radius:var(--radius-pill);
-  background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);
-  transition:all .2s ease;
-}
-.portfolio-banner a.back-link:hover{
-  background:rgba(255,255,255,0.2);
-  transform:translateX(-2px);
-}
-.portfolio-badge{
-  color:var(--text-secondary);font-size:11.5px;
-  display:flex;align-items:center;gap:6px;
-}
-.portfolio-dot{
-  width:7px;height:7px;border-radius:50%;
-  background:#38bdf8;display:inline-block;
-  box-shadow:0 0 10px #38bdf8;
-}
+.portfolio-banner a.back-link{flex-shrink:0;color:#fff;font-weight:600;font-size:13px !important;white-space:nowrap;text-decoration:none}
+.portfolio-banner a.back-link:hover{text-decoration:underline}
 
 /* ─── Corporate Sticky Navigation ────────────────────────────────────────── */
 nav{
@@ -717,8 +699,8 @@ footer{
 
 /* ─── Responsive Media Queries ───────────────────────────────────────────── */
 @media(max-width:960px){
-  .hero-wrap{grid-template-columns:1fr;gap:40px}
-  .split-grid{grid-template-columns:1fr}
+  .hero-wrap{grid-template-columns:minmax(0,1fr);gap:40px}
+  .split-grid{grid-template-columns:minmax(0,1fr)}
   .practice-grid{grid-template-columns:1fr 1fr}
   .process-steps{grid-template-columns:1fr 1fr}
   .spotlight-wrap{grid-template-columns:1fr;gap:40px}
@@ -737,20 +719,27 @@ footer{
   .calc-card{padding:28px 18px}
   .booking-card{padding:30px 18px}
   .footer-wrap{grid-template-columns:1fr}
-  .portfolio-banner{justify-content:center;padding:8px 14px}
-  .portfolio-badge{display:none}
-  .portfolio-banner a.back-link{font-size:11.5px;padding:4px 12px;white-space:nowrap}
+  .hero-title{font-size:clamp(24px,8vw,36px)}
+  .hero-trust{flex-wrap:wrap}
+  .hero-trust>:not(.trust-item){display:none}
 }
+
+  /* a11y pass */
+  .btn-nav-ghost{min-height:44px}
+  input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px !important}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+  :root{--text-dim:#8391a7}
+  .back-link,.float-tag,.client-label,.section-tag,.card-badge,.slider-bounds span,.result-badge,.result-breakdown,.practice-tag{font-size:12px !important}
+  .back-link,.logo,.btn-nav-primary,footer ul li a,.footer-bottom a,.nav-links a,.tab-btn{display:inline-flex !important;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  @media (max-width:700px){.portfolio-banner{padding:0 14px;font-size:12px}.back-long{display:none}.portfolio-banner p{text-align:right}}
 </style>
 </head>
 <body>
 
 <!-- ─── Top Portfolio Banner ─────────────────────────────────────────────── -->
 <div class="portfolio-banner">
-  <a href="/" class="back-link">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    Return to Reynard's Portfolio
-  </a>
+  <a href="/" class="back-link" aria-label="Return to Reynard's Portfolio">←&nbsp;<span class="back-long">Return to Reynard's&nbsp;</span>Portfolio</a>
+  <p>Sample site built by Reynard Tanggo. Reviews and numbers are examples.</p>
 </div>
 
 <!-- ─── Corporate Navigation ─────────────────────────────────────────────── -->
@@ -817,7 +806,7 @@ footer{
     <!-- Hero Image Card with dynamic badge -->
     <div class="hero-visual">
       <div class="hero-card">
-        <img src="/samples/meridian/hero-team.jpg" alt="Meridian Executive Leadership Team in Conference" width="600" height="440">
+        <img src="/samples/meridian/hero-team.webp" alt="Meridian Executive Leadership Team in Conference" width="600" height="440">
         <div class="hero-card-overlay"></div>
         <div class="hero-float-badge">
           <div class="float-meta">
@@ -954,7 +943,7 @@ footer{
       </div>
 
       <div class="calc-result">
-        <div class="result-badge">⚡ Estimated Business Impact</div>
+        <div class="result-badge"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg> Estimated Business Impact</div>
         <div class="result-num" id="costOutput">$81,000</div>
         <div class="result-desc">
           Estimated productivity and executive momentum gap accrued over your current search cycle.
@@ -982,7 +971,7 @@ footer{
 
   <div class="practice-grid">
     <div class="practice-card">
-      <div class="practice-icon">🏛️</div>
+      <div class="practice-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M3 9l9-6 9 6zM5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/></svg></div>
       <h4>Board & C-Suite Appointments</h4>
       <p>Chief Executive Officers, Board Directors, Presidents, and Operating Partners for founder-led and PE-backed firms.</p>
       <div class="practice-tags">
@@ -993,7 +982,7 @@ footer{
     </div>
 
     <div class="practice-card">
-      <div class="practice-icon">⚡</div>
+      <div class="practice-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
       <h4>Technology & AI Architecture</h4>
       <p>CTOs, VPs of Software Engineering, Heads of Machine Learning, and Chief Information Security Officers (CISOs).</p>
       <div class="practice-tags">
@@ -1004,7 +993,7 @@ footer{
     </div>
 
     <div class="practice-card">
-      <div class="practice-icon">📈</div>
+      <div class="practice-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div>
       <h4>Revenue & Commercial Operations</h4>
       <p>Chief Revenue Officers, Global VPs of Enterprise Sales, Heads of Strategic Growth, and RevOps leaders.</p>
       <div class="practice-tags">
@@ -1015,7 +1004,7 @@ footer{
     </div>
 
     <div class="practice-card">
-      <div class="practice-icon">💎</div>
+      <div class="practice-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M6 3h12l4 6-10 12L2 9zM2 9h20"/></svg></div>
       <h4>Product & Design Direction</h4>
       <p>Chief Product Officers, VPs of Product Management, and Executive Design Directors shaping category-defining software.</p>
       <div class="practice-tags">
@@ -1026,7 +1015,7 @@ footer{
     </div>
 
     <div class="practice-card">
-      <div class="practice-icon">⚖️</div>
+      <div class="practice-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/></svg></div>
       <h4>Finance, Legal & Governance</h4>
       <p>Chief Financial Officers, VPs of Strategic Finance, General Counsels, and Chief Compliance & Risk Officers.</p>
       <div class="practice-tags">
@@ -1037,7 +1026,7 @@ footer{
     </div>
 
     <div class="practice-card">
-      <div class="practice-icon">👥</div>
+      <div class="practice-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 4a4 4 0 0 1 0 8M18 15a7 7 0 0 1 4 6"/></svg></div>
       <h4>People & Talent Operations</h4>
       <p>Chief People Officers, VPs of Total Rewards, and Global Heads of Talent Acquisition who build scale-ready cultures.</p>
       <div class="practice-tags">
@@ -1088,10 +1077,10 @@ footer{
   <div class="spotlight-wrap">
     <div class="spotlight-images">
       <div class="spotlight-img-1">
-        <img src="/samples/meridian/executive-woman.jpg" alt="Partner Advisory Consultation" width="300" height="340">
+        <img loading="lazy" src="/samples/meridian/executive-woman.webp" alt="Partner Advisory Consultation" width="300" height="340">
       </div>
       <div class="spotlight-img-2">
-        <img src="/samples/meridian/team-meeting.jpg" alt="Boardroom Executive Interview" width="300" height="340">
+        <img loading="lazy" src="/samples/meridian/team-meeting.webp" alt="Boardroom Executive Interview" width="300" height="340">
       </div>
     </div>
 
@@ -1179,7 +1168,7 @@ footer{
         Submit Confidential Request →
       </button>
       <p class="form-note">
-        🔒 All inquiries are governed by non-disclosure and routed immediately through our secure GoHighLevel executive pipeline.
+        <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> All inquiries are governed by non-disclosure and routed immediately through our secure GoHighLevel executive pipeline.
       </p>
     </form>
   </div>
