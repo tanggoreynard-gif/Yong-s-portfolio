@@ -52,7 +52,7 @@ export const profile: Profile = {
   firstName: 'Reynard',
   handle: '@reynardtanggo',
   adminNumber: 'HLA-Verified',
-  role: 'GoHighLevel CRM Specialist & Administrative Virtual Assistant',
+  role: 'GoHighLevel CRM Specialist',
   avatarSrc: '/avatar.jpg',
   verifiedLabel: 'HighLevel Certified Admin · HLA Automation Builder',
   email: 'tanggoreynard@gmail.com',
@@ -67,7 +67,7 @@ export const profile: Profile = {
   // Keep it short: two halves, 5-8 words total.
   displayName: { line1: 'Building CRM & Automation Systems.', line2: 'Streamlining Operations.' },
   hero: {
-    body: 'Detail-oriented GoHighLevel CRM Specialist and Administrative Virtual Assistant building automated sales pipelines, lead follow-up systems, and structured backend operations.',
+    body: 'Detail-oriented GoHighLevel CRM Specialist building automated sales pipelines, lead follow-up systems, and structured backend operations.',
     portraitSrc: '/avatar.jpg',
     portraitAlt: 'Reynard Tanggo portrait',
   },
