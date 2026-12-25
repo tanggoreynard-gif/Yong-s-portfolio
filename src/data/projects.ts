@@ -52,7 +52,7 @@ export const mobileApps: MobileApp[] = [
   {
     name: 'Dual-Pipeline Sales & Onboarding Process Architecture',
     tagline: 'Interactive logic flowchart mapping 14 stages across lead intake, sales closing, and client onboarding.',
-    description: 'Production architecture diagram connecting webhooks, idempotent opportunity lookups, conditional decision branches, automated calendar rules, and 12 custom CRM fields.',
+    description: 'Production architecture diagram connecting webhooks, idempotent opportunity lookups, conditional decision branches, automated calendar rules, and 5 custom CRM fields.',
     imageSrc: '/proof/sales-process-map.png',
     imagePosition: 'center 25%',
     accentColor: '#16A34A',

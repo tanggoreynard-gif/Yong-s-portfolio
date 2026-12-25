@@ -44,7 +44,7 @@ type ScenarioSummary = { name: string; type: string; work: string; Icon: typeof 
 
 const SCENARIOS: ScenarioSummary[] = [
   { name: 'Lead Intake Automation', type: 'Intake & Booking', work: 'Instant SMS response, calendar routing, automated reminders', Icon: Gear },
-  { name: '8-Stage Sales Pipeline', type: 'Pipeline Organization', work: 'Kanban board, 12 custom fields, automated stage progression', Icon: FunnelSimple },
+  { name: '8-Stage Sales Pipeline', type: 'Pipeline Organization', work: 'Kanban board, 5 custom fields, automated stage progression', Icon: FunnelSimple },
   { name: 'Executive Admin & SOPs', type: 'Operations & Tracking', work: 'Google Workspace, Excel tracking, inbox triage SOPs', Icon: AppWindow },
 ]
 

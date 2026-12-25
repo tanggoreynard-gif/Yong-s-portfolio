@@ -34,7 +34,7 @@ const SCENARIOS: ScenarioDoc[] = [
     poster: '/proof/02-call-booked-stage.png',
     label: 'Lead Nurture & Retention Logic',
     kicker: 'Scenario 03 · Appointment Show-Rate Protection',
-    sub: '24h & 20m SMS Cadence · Calendar Sync · Reschedule Recovery',
+    sub: '24h & 30m SMS Cadence · Calendar Sync · Reschedule Recovery',
   },
 ]
 
@@ -63,7 +63,7 @@ const SCENARIO_ITEMS: ScenarioItem[] = [
     name: 'Disorganized Deals & Missing Follow-Ups',
     role: 'Scenario · High-Volume Sales Pipeline',
     problem: 'Challenge: Opportunities get lost in messy inboxes with no clear deal stage or next steps.',
-    solution: 'Solution: Structured an 8-stage visual Kanban board with 12 custom qualification fields and automated stage progression.',
+    solution: 'Solution: Structured an 8-stage visual Kanban board with 5 custom qualification fields and automated stage progression.',
     tags: ['Kanban Board', 'Custom Fields', 'Data Hygiene', 'Smart Lists'],
     Icon: Kanban,
   },

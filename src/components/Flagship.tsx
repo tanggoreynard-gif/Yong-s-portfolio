@@ -120,7 +120,7 @@ const TABS: FlagshipTab[] = [
     pageTitle: 'Omnichannel Client Comms',
     nav: 'tools',
     caption:
-      'Automated SMS reminders (24h & 20m before calls) and triggered follow-up notices delivering responsive, sub-minute lead engagement.',
+      'Automated SMS reminders (24h & 30m before calls) and triggered follow-up notices delivering responsive, sub-minute lead engagement.',
     Icon: Toolbox,
   },
   {
@@ -130,7 +130,7 @@ const TABS: FlagshipTab[] = [
     pageTitle: 'Custom Fields & Smart Lists',
     nav: 'desk',
     caption:
-      '12 custom qualification fields (budget, industry, challenge, meet time) keeping CRM contact databases clean and structured.',
+      '5 custom qualification fields (budget, industry, challenge, meet time) keeping CRM contact databases clean and structured.',
     Icon: MapPinLine,
   },
 ]
@@ -176,7 +176,7 @@ const UPDATES: Update[] = [
     ago: 'Active',
     kind: 'New',
     title: 'Automated Discovery Call Reminders Launched',
-    text: 'Configured 24h and 20m multi-channel SMS and email reminders to maximize show-up rates for qualified bookings.',
+    text: 'Configured 24h and 30m multi-channel SMS and email reminders to maximize show-up rates for qualified bookings.',
   },
   {
     date: 'Aug 24',
@@ -191,7 +191,7 @@ const UPDATES: Update[] = [
     year: '2026',
     ago: 'Active',
     kind: 'New',
-    title: '12 Qualification Custom Fields Initialized',
+    title: '5 Qualification Custom Fields Initialized',
     text: 'Standardized budget, industry, and challenge data points across all inbound contacts for smart list targeting.',
   },
 ]
@@ -203,7 +203,7 @@ const BOARD: { name: string; tasks: Task[] }[] = [
     name: 'New Lead',
     tasks: [
       { title: 'Inbound Form Intake', tag: 'Web Form', mine: true },
-      { title: '12 Custom Fields Captured', tag: 'Data Schema' },
+      { title: '5 Custom Fields Captured', tag: 'Data Schema' },
       { title: 'Contact Tagged "new lead"', tag: 'Tag Sync' },
     ],
   },
@@ -238,7 +238,7 @@ const TOOLS: Tool[] = [
   { name: 'Opportunity Kanban', note: '8-stage pipeline board', Icon: ImageSquare },
   { name: 'Calendar Booking Sync', note: 'Round-robin scheduling', Icon: FilePdf },
   { name: 'Invoice Delivery Engine', note: 'Automated payment alerts', Icon: TextAa },
-  { name: 'Custom Fields Schema', note: '12 qualification parameters', Icon: QrCode },
+  { name: 'Custom Fields Schema', note: '5 qualification parameters', Icon: QrCode },
   { name: 'Cancellation Alert', note: 'Instant owner fail-safe', Icon: Scissors },
   { name: 'Smart List Segmentation', note: 'Audience filtering', Icon: ArrowsOutSimple },
   { name: 'Activity Attribution', note: 'Direct traffic tracking', Icon: Microphone },
@@ -278,7 +278,7 @@ type Lead = {
 const LEADS: Lead[] = [
   { name: 'MARY Jane', place: '0942 614 4812', rating: '5.0', reviews: 'New Lead', score: 98, angle: 'Booked' },
   { name: 'Reynard Tanggo', place: 'tanggoreynard@gmail.com', rating: '5.0', reviews: 'Admin', score: 100, angle: 'Owner' },
-  { name: 'Discovery Call Candidate', place: 'Qualified Intake', rating: '4.9', reviews: '12 Fields', score: 92, angle: 'Proposal' },
+  { name: 'Discovery Call Candidate', place: 'Qualified Intake', rating: '4.9', reviews: '5 Fields', score: 92, angle: 'Proposal' },
   { name: 'Coaching Client Intake', place: 'Service Pipeline', rating: '4.8', reviews: '5 Stages', score: 88, angle: 'Active' },
   { name: 'Networking Lead Referral', place: 'Direct Source', rating: '4.7', reviews: '1 Stage', score: 84, angle: 'Nurture' },
 ]
@@ -645,7 +645,7 @@ function LeadsMock() {
       </div>
 
       <span className="flagship__foot" style={{ ['--i' as string]: 9 }}>
-        Sample qualification score (0–100) based on 12 custom field responses — demo data only.
+        Sample qualification score (0–100) based on 5 custom field responses — demo data only.
       </span>
     </>
   )

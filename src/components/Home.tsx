@@ -434,10 +434,10 @@ export default function Home() {
               <span className="home__flow-arr">→</span>
               <span className="home__flow-node">24h SMS</span>
               <span className="home__flow-arr">→</span>
-              <span className="home__flow-node">20m Alert</span>
+              <span className="home__flow-node">30m Alert</span>
             </div>
             <p className="home__demo-body">
-              Automated booking confirmation, calendar event syncing, and staged reminders (24h and 20m prior) to maximize show-up rates.
+              Automated booking confirmation, calendar event syncing, and staged reminders (24h and 30m prior) to maximize show-up rates.
             </p>
           </div>
 

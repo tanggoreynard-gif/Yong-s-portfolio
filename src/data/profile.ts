@@ -72,7 +72,7 @@ export const profile: Profile = {
     portraitAlt: 'Reynard Tanggo portrait',
   },
   socials: [
-    { label: 'LinkedIn profile', href: 'https://linkedin.com', iconPath: '/icons/linkedin.svg' },
+    { label: 'LinkedIn profile', href: 'https://www.linkedin.com/in/reynard-tanggo', iconPath: '/icons/linkedin.svg' },
     { label: 'Email Reynard', href: 'mailto:tanggoreynard@gmail.com', iconPath: '/icons/gmail.svg' },
   ],
 }

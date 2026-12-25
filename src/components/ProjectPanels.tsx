@@ -55,8 +55,8 @@ const ARCH_PROOFS: ProofItem[] = [
     badge: 'Data Architecture',
     src: '/proof/ghl-custom-fields.png',
     alt: 'GoHighLevel Contact Custom Fields Setup',
-    desc: '12 custom qualification fields configured inside GHL (What industry are you?, Monthly Budget, Website URL, Current Challenge, Best Time To Meet, etc.) powering smart list filters and targeted messaging.',
-    tags: ['12 Custom Fields', 'Data Hygiene', 'Lead Qualification', 'GHL Keys'],
+    desc: '5 custom qualification fields configured inside GHL (What industry are you?, Monthly Budget, Website URL, Current Challenge, Best Time To Meet) powering smart list filters and targeted messaging.',
+    tags: ['5 Custom Fields', 'Data Hygiene', 'Lead Qualification', 'GHL Keys'],
     wide: false,
   },
   {
@@ -93,7 +93,7 @@ export function PlanPanel() {
             <span className="proof-deck__stat-lbl">Sales Process</span>
           </li>
           <li className="proof-deck__stat">
-            <span className="proof-deck__stat-val">12 Fields</span>
+            <span className="proof-deck__stat-val">5 Fields</span>
             <span className="proof-deck__stat-lbl">CRM Schema</span>
           </li>
           <li className="proof-deck__stat">

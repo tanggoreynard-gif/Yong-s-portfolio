@@ -37,8 +37,8 @@ const SAMPLES: Sample[] = [
     file: '02-call-booked-stage.png',
     label: '002_Call Booked Stage',
     stage: 'Booking & Reminders',
-    desc: 'Discovery call booking confirmation, calendar sync, plus staged multi-step reminders (24h and 20m before the call) to maximize show-up rates.',
-    nodes: 'Appointment Status · Opportunity Sync · 24h Reminder · 20m SMS/Email Alert',
+    desc: 'Discovery call booking confirmation, calendar sync, plus staged multi-step reminders (24h and 30m before the call) to maximize show-up rates.',
+    nodes: 'Appointment Status · Opportunity Sync · 24h Reminder · 30m SMS/Email Alert',
   },
   {
     file: '03-cancellation-alert.png',
