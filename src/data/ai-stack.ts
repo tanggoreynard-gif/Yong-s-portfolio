@@ -71,7 +71,7 @@ export const aiStack: StackNode = {
           Icon: ChatCircleDots,
           logos: [GHL],
           name: 'Lead Nurture & Reminders',
-          what: 'Instant SMS response and multi-step discovery call reminders (24h & 30m before).',
+          what: 'Instant SMS response and multi-step discovery call email reminders (24h & 30m before).',
           stack: 'GHL Workflows · SMS · Email',
           status: 'Live',
         },

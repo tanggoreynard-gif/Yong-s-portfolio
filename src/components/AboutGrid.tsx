@@ -34,7 +34,7 @@ const CAPABILITIES: Capability[] = [
   },
   {
     index: '02',
-    title: 'Automated Lead Follow-ups & SMS Reminders',
+    title: 'Automated Lead Follow-ups & Email Reminders',
     marks: [GHL, ZAPIER],
   },
   {

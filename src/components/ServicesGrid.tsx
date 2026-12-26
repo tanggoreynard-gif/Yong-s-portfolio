@@ -83,7 +83,7 @@ const SERVICES: Service[] = [
     description: 'Multi-channel automated workflows ensuring no prospect falls through the cracks.',
     chip: 'Automation',
     logos: [GHL, OPENAI],
-    bullets: ['Instant missed-call text-back workflows', 'Appointment confirmation & SMS reminders', 'Proposal & invoice follow-up sequences'],
+    bullets: ['Instant missed-call text-back workflows', 'Appointment confirmation & email reminders', 'Proposal & invoice follow-up sequences'],
   },
   {
     index: '03',
@@ -218,7 +218,7 @@ export default function ServicesGrid() {
               <span className="sgrid__flow-eyebrow">Live Automation</span>
               <h2 className="sgrid__flow-title">Inbound Lead to Confirmed Appointment</h2>
               <p className="sgrid__flow-sub">
-                An automated conversion sequence configured in GoHighLevel with immediate notification, wait delays, staged SMS reminders, and conditional show-rate routing.
+                An automated conversion sequence configured in GoHighLevel with immediate notification, wait delays, staged email reminders, and conditional show-rate routing.
               </p>
             </div>
             <ul className="sgrid__flow-tools" role="list" aria-label="Tools that power this flow">

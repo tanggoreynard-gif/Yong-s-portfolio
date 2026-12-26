@@ -34,7 +34,7 @@ const SCENARIOS: ScenarioDoc[] = [
     poster: '/proof/02-call-booked-stage.png',
     label: 'Lead Nurture & Retention Logic',
     kicker: 'Scenario 03 · Appointment Show-Rate Protection',
-    sub: '24h & 30m SMS Cadence · Calendar Sync · Reschedule Recovery',
+    sub: '24h & 30m Email Cadence · Calendar Sync · Reschedule Recovery',
   },
 ]
 

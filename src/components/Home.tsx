@@ -432,7 +432,7 @@ export default function Home() {
               <span className="home__flow-arr">→</span>
               <span className="home__flow-node">Calendar Sync</span>
               <span className="home__flow-arr">→</span>
-              <span className="home__flow-node">24h SMS</span>
+              <span className="home__flow-node">24h Email</span>
               <span className="home__flow-arr">→</span>
               <span className="home__flow-node">30m Alert</span>
             </div>

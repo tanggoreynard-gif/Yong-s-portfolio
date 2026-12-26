@@ -120,7 +120,7 @@ const TABS: FlagshipTab[] = [
     pageTitle: 'Omnichannel Client Comms',
     nav: 'tools',
     caption:
-      'Automated SMS reminders (24h & 30m before calls) and triggered follow-up notices delivering responsive, sub-minute lead engagement.',
+      'Automated email reminders (24h & 30m before calls) and triggered follow-up notices delivering responsive, sub-minute lead engagement.',
     Icon: Toolbox,
   },
   {
@@ -176,7 +176,7 @@ const UPDATES: Update[] = [
     ago: 'Active',
     kind: 'New',
     title: 'Automated Discovery Call Reminders Launched',
-    text: 'Configured 24h and 30m multi-channel SMS and email reminders to maximize show-up rates for qualified bookings.',
+    text: 'Configured 24h and 30m email reminders to maximize show-up rates for qualified bookings.',
   },
   {
     date: 'Aug 24',
@@ -211,7 +211,7 @@ const BOARD: { name: string; tasks: Task[] }[] = [
     name: 'Call Booked',
     tasks: [
       { title: 'Discovery Scheduled (Aug 27)', tag: 'GHL Calendar', mine: true },
-      { title: '24h Reminder SMS Dispatched', tag: 'Automated' },
+      { title: '24h Reminder Email Dispatched', tag: 'Automated' },
       { title: 'Owner Calendar Synced', tag: 'Calendar' },
     ],
   },
